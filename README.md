@@ -1,4 +1,8 @@
-## Hi there 👋
+## Ahoy-hoy!
+
+I work at [Quirktree](https://github.com/quirktree) on engineering projects in security, privacy and compliance.
+
+Most of my work is in private repositories. My open source contributions are in [Quirktree's organization](https://github.com/orgs/quirktree/repositories).
 
 <!--
 **gregatquirktree/gregatquirktree** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
